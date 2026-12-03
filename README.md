@@ -1,4 +1,4 @@
-This repository is for releasing built .xcframework files for the IonicLiveUpdates pod
+This repository hosts the prebuilt IonicLiveUpdates .xcframework releases for Swift Package Manager and CocoaPods.
 
 ## Installation
 
