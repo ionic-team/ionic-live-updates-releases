@@ -10,8 +10,4 @@
 
 ### CocoaPods
 
-CocoaPods trunk is frozen at 0.6.0. Install later versions by tag.
-
-```ruby
-pod 'IonicLiveUpdates', :git => 'https://github.com/ionic-team/ionic-live-updates-releases.git', :tag => '0.6.1'
-```
+0.6.0 is the last CocoaPods release. Use Swift Package Manager for later versions.
