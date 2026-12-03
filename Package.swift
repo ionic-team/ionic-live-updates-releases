@@ -14,8 +14,8 @@ let package = Package(
     targets: [
       .binaryTarget(
         name: "IonicLiveUpdates",
-        url: "https://github.com/ionic-team/ionic-live-updates-releases/releases/download/0.6.0/IonicLiveUpdates.xcframework.zip",
-        checksum: "73414752bf77048b11faf5781a8f2ae75fc2b7fa87449a05fffdcbba3af72151"
+        url: "https://github.com/ionic-team/ionic-live-updates-releases/releases/download/0.6.1/IonicLiveUpdates.xcframework.zip",
+        checksum: "c53521716d377071dd79407588968e82b8412f215fe4fadf010f5e7983f50cbb"
       )
     ]
 )
