@@ -10,7 +10,7 @@
 
 ### CocoaPods
 
-CocoaPods trunk is read-only; 0.6.0 is the last version published there. For later versions, pin a tag:
+CocoaPods trunk is frozen at 0.6.0. Install later versions by tag.
 
 ```ruby
 pod 'IonicLiveUpdates', :git => 'https://github.com/ionic-team/ionic-live-updates-releases.git', :tag => '0.6.1'
